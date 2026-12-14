@@ -2,7 +2,7 @@
   "enabled": true,
   "version": "4.0-nomarket",
   "trainer": "sklearn-logistic-regression-cv",
-  "trainedAt": "2026-12-07T17:28:05.074696Z",
+  "trainedAt": "2026-12-14T23:13:16.359465Z",
   "trainingSeasons": [
     "2023/24",
     "2024/25"
