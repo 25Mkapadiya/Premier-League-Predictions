@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:27:32.929278Z",
+  "updated": "2026-12-17T08:34:27.211148Z",
   "success": true,
   "error": null,
   "logTail": "No-key refresh: fixtures=380 finals=150 FD=True Understat=False market=0\nNo-key predictions: generated=230, preserved=150, locked=150, retro=0, marketModel=0, noMarketModel=230\n"
